@@ -1,5 +1,5 @@
 # AlentiginosusRhizobia
-Code to work with genomes for the rhizobia associated with _Astragalus lentiginosus_.
+Code to work with genomes for the rhizobia associated with _Astragalus lentiginosus_. Raw reads and genomic bins can be found in BioProject PRJNA1498131. 
 
 # Assembly, binning, and taxonomy
 
